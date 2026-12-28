@@ -32,7 +32,8 @@ If the build says the image is too large, don't raise `BOARD_RECOVERYIMAGE_PARTI
 ## Before flashing
 
 - The bootloader is locked. Unlocking normally erases the phone.
-- There is no tested way back to the S112 stock software yet. The kernel in this tree is from the older S109 software.
+- Follow the [test steps](https://github.com/notnoelchannel2/android_kernel_gigaset_gs170/blob/main/TESTING.md): full backup first, then flash only `recovery`.
+- The kernel in this tree is from the older S109 software. It has not been tried on a phone with S112.
 - Stock Android may put its own recovery back when it starts.
 
 ## What the settings are based on
@@ -44,7 +45,7 @@ If the build says the image is too large, don't raise `BOARD_RECOVERYIMAGE_PARTI
 | Picture turned by 180 degrees | `ro.sf.hwrotation=180` on the phone |
 | USB start-up command | Stock `init.recovery.mt6735.rc` |
 | Brightness file | Taken from the TWRP tree of the Meizu M5c, a phone with the same chip |
-| 16 MB recovery partition | Assumed from a similar MT6737 phone |
+| 16 MB recovery partition | Assumed from a similar MT6737 phone. Step 1 of the test steps confirms it |
 
 ## Known limits
 

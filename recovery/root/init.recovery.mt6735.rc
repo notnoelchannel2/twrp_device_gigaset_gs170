@@ -1,0 +1,3 @@
+on init
+    # Let a computer see the phone on USB (from the stock recovery)
+    write /sys/devices/platform/mt_usb/cmode 1
